@@ -1,0 +1,11 @@
+PS C:\Users\user\Desktop\hw01-hello>  node profile.js
+Profile Card
+Name: Pavel
+City: Akhaltsikhe
+Age: 33
+Completed Lectures: 4
+Is Student: true
+string
+number
+boolean
+PS C:\Users\user\Desktop\hw01-hello> 
